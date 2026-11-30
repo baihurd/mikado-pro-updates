@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "1.0.76",
-  "apkUrl": "https://github.com/baihurd/mikado-pro-updates/releases/download/v1.0.76/MikadoPRO-1.0.76-debug.apk",
-  "notes": "versionCode: 76\nПатч закрытия смены: разрешено закрытие пустой сетки после ручного удаления клиентов, восстановление зависших данных и резервная обработка касания на старых Android WebView."
+  "versionCode": 77,
+  "versionName": "1.0.77",
+  "apkUrl": "https://github.com/baihurd/mikado-pro-updates/releases/download/v1.0.77/MikadoPRO-1.0.77-debug.apk",
+  "notes": "versionCode: 77\nПринудительное закрытие смены после подтверждения: смена закрывается даже при ошибке данных. Добавлены диагностический код, текст причины и сохранение снимка ошибки для разработчика."
 }
