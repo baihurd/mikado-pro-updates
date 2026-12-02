@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "1.0.77",
-  "apkUrl": "https://github.com/baihurd/mikado-pro-updates/releases/download/v1.0.77/MikadoPRO-1.0.77-debug.apk",
-  "notes": "versionCode: 77\nПринудительное закрытие смены после подтверждения: смена закрывается даже при ошибке данных. Добавлены диагностический код, текст причины и сохранение снимка ошибки для разработчика."
+  "versionCode": 78,
+  "versionName": "1.0.78",
+  "apkUrl": "https://github.com/baihurd/mikado-pro-updates/releases/download/v1.0.78/MikadoPRO-1.0.78-debug.apk",
+  "notes": "versionCode: 78\nИсправлено хранение архива смен: история перенесена в локальную базу приложения без удаления старых смен. Устранена ошибка QuotaExceededError при закрытии смены."
 }
